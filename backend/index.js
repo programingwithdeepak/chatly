@@ -13,7 +13,7 @@ const port=process.env.PORT || 5000
 
 
 app.use(cors({
-    origin:"https://chatly-nc5t.onrender.com",
+    origin:"https://chatly-vtb6.onrender.com",
     credentials:true
 }))
 app.use(express.json())
