@@ -7,7 +7,7 @@ let app = express()
 const server=http.createServer(app)
 const io=new Server(server,{
     cors:{
-        origin:"https://chatly-nc5t.onrender.com"
+        origin:"https://chatly-vtb6.onrender.com"
     }
 })
  const userSocketMap ={}
